@@ -1,1 +1,7 @@
-<ng-hierarchy-view></ng-hierarchy-view>
+<h1>{{ title }}</h1>
+
+<ng-hierarchy-view
+  [data]="hierarchyData"
+  [config]="hierarchyConfig"
+  (nodeSelected)="onNodeSelected($event)">
+</ng-hierarchy-view>
